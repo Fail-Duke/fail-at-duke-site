@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A, Share a resource</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#2433FF}
+a{color:inherit}a:hover{opacity:.8}
+.f input[type=text],.f input[type=email],.f input[type=url],.f textarea,.f select{font:inherit;font-size:18px;color:#0B0B12;background:#FFFFFF;border:2px solid #0B0B12;padding:12px 14px;min-height:52px;box-sizing:border-box;width:100%;border-radius:0}
+.f textarea{min-height:120px;resize:vertical}
+.f input:focus,.f textarea:focus,.f select:focus,.f button:focus-visible,a:focus-visible{outline:3px solid #2433FF;outline-offset:2px}
+.f input[type=checkbox],.f input[type=radio]{width:22px;height:22px;accent-color:#2433FF;margin:0;flex:0 0 auto}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif; color: #0B0B12; background: #FFFFFF">
+
+<div style="background: #2433FF; color: #FFFFFF">
+<header style="max-width: 1360px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<a href="Main.dc.html" style="font-weight: 900; font-size: 19px; letter-spacing: -0.02em; text-decoration: none">FAIL @ DUKE</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px; font-weight: 500">
+<a href="About.dc.html" style="text-decoration: none">About</a>
+<a href="Events.dc.html" style="text-decoration: none">Events</a>
+<a href="Library.dc.html" aria-current="page" style="text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px">The FAIL Library</a>
+<a href="Involved.dc.html" style="text-decoration: none">Get Involved</a>
+</nav>
+</header>
+<section style="max-width: 1360px; margin: 0 auto; padding: 56px 40px 80px; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase">Share a resource</p>
+<h1 style="margin: 0; font-size: clamp(48px, 7vw, 104px); line-height: 0.96; letter-spacing: -0.035em; font-weight: 900; max-width: 1100px">What got you through it?</h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.45; font-weight: 500; max-width: 680px">A book, a podcast, a song, an essay. Start with the question you were asking. A student on our team reads every entry before it goes up.</p>
+</section>
+</div>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 72px 40px 96px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form class="f" onSubmit="{{ send }}" style="flex: 1 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 40px">
+
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 22px">
+<legend style="padding: 0 0 18px; font-size: 32px; font-weight: 800; letter-spacing: -0.02em">1. The question</legend>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="s-q" style="font-size: 18px; font-weight: 700">What question were you asking yourself? <span style="font-weight: 400; color: #4A4A57">(required)</span></label>
+<input id="s-q" type="text" placeholder="Am I…" required>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 18px; font-weight: 700">What were you navigating? <span style="font-weight: 400; color: #4A4A57">(pick any)</span></p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px 24px">
+<sc-for list="{{ feelings }}" as="f" hint-placeholder-count="10">
+<label style="display: flex; gap: 12px; align-items: center; font-size: 17px; min-height: 44px"><input type="checkbox">{{ f }}</label>
+</sc-for>
+</div>
+</div>
+</fieldset>
+
+<fieldset style="margin: 0; padding: 32px 0 0; border: 0; border-top: 2px solid #0B0B12; display: flex; flex-direction: column; gap: 22px">
+<legend style="padding: 0 0 18px; font-size: 32px; font-weight: 800; letter-spacing: -0.02em; float: left; width: 100%">2. What helped</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 22px">
+<div style="flex: 2 1 320px; display: flex; flex-direction: column; gap: 8px"><label for="s-t" style="font-size: 18px; font-weight: 700">Title <span style="font-weight: 400; color: #4A4A57">(required)</span></label><input id="s-t" type="text" required></div>
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px"><label for="s-a" style="font-size: 18px; font-weight: 700">Author or creator</label><input id="s-a" type="text"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 22px">
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px"><label for="s-type" style="font-size: 18px; font-weight: 700">Type</label><select id="s-type"><option>Book</option><option>Article</option><option>Podcast</option><option>Video</option><option>Song</option><option>Something else</option></select></div>
+<div style="flex: 2 1 320px; display: flex; flex-direction: column; gap: 8px"><label for="s-l" style="font-size: 18px; font-weight: 700">Link, if there is one</label><input id="s-l" type="url" placeholder="https://"></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="s-m" style="font-size: 18px; font-weight: 700">What it meant to you <span style="font-weight: 400; color: #4A4A57">(required, a sentence or two is plenty)</span></label><textarea id="s-m" required></textarea></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="s-w" style="font-size: 18px; font-weight: 700">Where you were when you found it <span style="font-weight: 400; color: #4A4A57">(optional)</span></label><textarea id="s-w" style="min-height: 88px"></textarea></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="s-k" style="font-size: 18px; font-weight: 700">What you'd want another Duke student to take away <span style="font-weight: 400; color: #4A4A57">(optional)</span></label><textarea id="s-k" style="min-height: 88px"></textarea></div>
+</fieldset>
+
+<fieldset style="margin: 0; padding: 32px 0 0; border: 0; border-top: 2px solid #0B0B12; display: flex; flex-direction: column; gap: 22px">
+<legend style="padding: 0 0 18px; font-size: 32px; font-weight: 800; letter-spacing: -0.02em; float: left; width: 100%">3. You</legend>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 18px; font-weight: 700">How should we credit you?</p>
+<label style="display: flex; gap: 12px; align-items: center; font-size: 17px; min-height: 44px"><input type="radio" name="credit" checked>Show my name and class year</label>
+<label style="display: flex; gap: 12px; align-items: center; font-size: 17px; min-height: 44px"><input type="radio" name="credit">Class year only</label>
+<label style="display: flex; gap: 12px; align-items: center; font-size: 17px; min-height: 44px"><input type="radio" name="credit">Fully anonymous</label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 22px">
+<div style="flex: 2 1 320px; display: flex; flex-direction: column; gap: 8px"><label for="s-n" style="font-size: 18px; font-weight: 700">Name</label><input id="s-n" type="text"></div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px"><label for="s-y" style="font-size: 18px; font-weight: 700">Class year</label><select id="s-y"><option>Class of 2027</option><option>Class of 2028</option><option>Class of 2029</option><option>Class of 2030</option><option>Grad student</option><option>Alum</option></select></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="s-e" style="font-size: 18px; font-weight: 700">Email <span style="font-weight: 400; color: #4A4A57">(optional, never shown)</span></label><input id="s-e" type="email" placeholder="netid@duke.edu"><p style="margin: 0; font-size: 15px; color: #4A4A57">Only so we can ask before we edit, or reach you if you ask us to take it down.</p></div>
+<label style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45; background: #EEF0FF; padding: 18px"><input type="checkbox" required style="margin-top: 2px">I'm a Duke student, and Fail @ Duke can publish this on its website and social media, credited the way I chose above. I can ask for it to be removed at any time. (required)</label>
+</fieldset>
+
+<button type="submit" style="align-self: flex-start; font: inherit; font-size: 18px; font-weight: 700; color: #FFFFFF; background: #2433FF; border: 0; padding: 18px 28px; min-height: 56px; cursor: pointer">Send it to the Library</button>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="flex: 1 1 640px; display: flex; flex-direction: column; gap: 20px; border-top: 2px solid #0B0B12; padding-top: 32px">
+<h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800">{{ thanksTitle }}</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.5; max-width: 640px">{{ thanksBody }}</p>
+<a href="Library.dc.html" style="align-self: flex-start; font-size: 17px; font-weight: 700; text-decoration: none; border: 2px solid #0B0B12; padding: 14px 22px">Back to the Library</a>
+</div>
+</sc-if>
+
+<aside style="flex: 0 1 380px; display: flex; flex-direction: column; gap: 24px; background: #0B0B12; color: #FFFFFF; padding: 36px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: #9EA6FF">How we handle what you share</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.5">A student on our team reads every entry. We may trim it for length, and we'll check with you first if you left an email.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.5">Your email is never published. Nothing goes up without the box above ticked.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.5">Want something taken down? Write to failatduke@gmail.com and we'll remove it.</p>
+<a href="Privacy.dc.html" style="font-size: 16px; font-weight: 700">Read our privacy note</a>
+</aside>
+</section>
+
+<footer style="background: #2433FF; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; font-size: 15px; line-height: 1.5">
+<p style="margin: 0; max-width: 640px">Fail @ Duke is a student-led initiative. It is not an official office of Duke University. If something heavier is going on, Duke's counseling services are there for you.</p>
+<div style="display: flex; gap: 24px; font-weight: 700"><a href="#" style="text-decoration: none">Instagram</a><a href="#" style="text-decoration: none">LinkedIn</a><a href="Share.dc.html" style="text-decoration: none">Share a resource</a><a href="Privacy.dc.html" style="text-decoration: none">Privacy</a></div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2900}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sent: false }; }
+  renderVals() {
+    return {
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      send: (ev) => { if (ev && ev.preventDefault) ev.preventDefault(); this.setState({ sent: true }); },
+      feelings: ["I feel like I'm falling behind", "I don't know what I want to do", "I'm struggling with rejection", "I'm afraid to change directions", "I'm constantly comparing myself", "I'm trying to figure out who I am", "I'm struggling with perfectionism", "I'm redefining what success means to me", "I feel overwhelmed by expectations", "I'm going through something hard"]
+    };
+  }
+}
+</script>
+</body>
+</html>

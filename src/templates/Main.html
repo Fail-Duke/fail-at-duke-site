@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A, The Question</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#2433FF}
+a{color:inherit}a:hover{opacity:.8}
+@keyframes blink{50%{opacity:0}}
+#ask-q::placeholder{color:rgba(255,255,255,0.78)}
+#ask-q:focus{outline:3px solid #FFFFFF;outline-offset:2px}
+@keyframes nudge{50%{transform:translateY(4px)}}
+.nudge{animation:nudge 1.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.caret,.nudge{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif; color: #FFFFFF; background: #2433FF">
+
+<header style="max-width: 1360px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<a href="Main.dc.html" style="font-weight: 900; font-size: 19px; letter-spacing: -0.02em; text-decoration: none">FAIL @ DUKE</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px; font-weight: 500">
+<a href="About.dc.html" style="text-decoration: none">About</a>
+<a href="Events.dc.html" style="text-decoration: none">Events</a>
+<a href="Library.dc.html" style="text-decoration: none">The FAIL Library</a>
+<a href="Involved.dc.html" style="text-decoration: none">Get Involved</a>
+</nav>
+</header>
+
+<section aria-label="Fail @ Duke" style="max-width: 1360px; margin: 0 auto; padding: 48px 40px 64px; min-height: 760px; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; justify-content: space-between; gap: 48px">
+<h1 style="margin: 0; font-size: 16cqw; line-height: 0.86; letter-spacing: -0.04em; font-weight: 900; white-space: nowrap">FAIL @ DUKE</h1>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase">Asked by real Duke students</p>
+<p style="margin: 0; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.08; letter-spacing: -0.025em; font-weight: 800; max-width: 1100px; min-height: 2.2em; text-wrap: balance"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{fullQ}}</span><span aria-hidden="true">{{typed}}</span><span class="caret" style="display: inline-block; width: 0.07em; height: 0.8em; background: #FFFFFF; margin-left: 0.06em; vertical-align: -0.06em; animation: blink 1s steps(1) infinite" aria-hidden="true"></span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
+<button onClick="{{ shuffle }}" style="font: inherit; font-size: 17px; font-weight: 700; color: #2433FF; background: #FFFFFF; border: 0; padding: 16px 24px; min-height: 56px; cursor: pointer">Show me another question</button>
+<a href="#who" style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none">Who we are <span class="nudge" aria-hidden="true" style="display: inline-block">↓</span></a>
+</div>
+</div>
+</section>
+
+<section id="who" style="background: #0B0B12; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 120px 40px; min-height: 640px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 40px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #9EA6FF">Who we are</p>
+<h2 aria-label="{{ whoLine }}" style="margin: 0; font-size: clamp(36px, 5.2vw, 76px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 800; max-width: 1200px; min-height: 3.2em; text-wrap: balance"><span aria-hidden="true">{{whoTyped}}</span><span class="caret" style="display: inline-block; width: 0.07em; height: 0.8em; background: #FFFFFF; margin-left: 0.06em; vertical-align: -0.06em; animation: blink 1s steps(1) infinite" aria-hidden="true"></span></h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between; border-top: 1px solid #3A3A4A; padding-top: 28px">
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #D6D6E0; max-width: 620px">A student-led initiative at Duke, founded in spring 2026. Roundtables, speaker conversations and the FAIL Library.</p>
+<a href="About.dc.html" style="font-size: 17px; font-weight: 700; text-decoration: none; border: 2px solid #FFFFFF; padding: 14px 22px">More about us</a>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; color: #0B0B12">
+<div style="max-width: 1360px; margin: 0 auto; padding: 96px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: baseline">
+<h2 style="margin: 0; font-size: 56px; line-height: 1; letter-spacing: -0.03em; font-weight: 800">What are you navigating right now?</h2>
+<p style="margin: 0; font-size: 17px; color: #4A4A57; max-width: 380px">Each one opens what other Duke students found when they were somewhere similar.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); column-gap: 32px">
+<sc-for list="{{ feelings }}" as="f" hint-placeholder-count="10">
+<a href="{{ f.href }}" style="display: flex; justify-content: space-between; gap: 16px; padding: 22px 0; border-top: 2px solid #0B0B12; font-size: 26px; font-weight: 700; letter-spacing: -0.015em; text-decoration: none; color: #0B0B12">{{ f.label }}<span style="color: #2433FF" aria-hidden="true">→</span></a>
+</sc-for>
+</div>
+<a href="Library.dc.html" style="align-self: flex-start; font-size: 17px; font-weight: 700; text-decoration: none; border: 2px solid #0B0B12; padding: 14px 22px">Or browse every question in the Library</a>
+</div>
+</section>
+
+<div style="background: #2433FF">
+<section id="ask" style="background: #2433FF; max-width: 1360px; margin: 0 auto; padding: 80px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<label for="ask-q" style="font-size: 40px; line-height: 1.1; font-weight: 800; letter-spacing: -0.025em">What are you asking yourself right now?</label>
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<input id="ask-q" type="text" placeholder="Am I…" style="flex: 1 1 420px; min-width: 0; box-sizing: border-box; font: inherit; font-size: 20px; color: #FFFFFF; background: transparent; border: 2px solid #FFFFFF; padding: 14px 18px; min-height: 56px">
+<button onClick="{{ send }}" style="font: inherit; font-size: 17px; font-weight: 700; color: #2433FF; background: #FFFFFF; border: 0; padding: 16px 24px; min-height: 56px; cursor: pointer">Add my question</button>
+</div>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 20px; font-weight: 500">{{ thanks }}</p>
+</sc-if>
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px">Anonymous. No name, no email. A student on our team reads every question.</p>
+</section>
+</div>
+
+<section style="background: #0B0B12; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 96px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<sc-if value="{{ upcoming }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #9EA6FF">Next event</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800">[EVENT TITLE]</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #D6D6E0">[FORMAT] · [DATE] · [TIME] · [LOCATION]</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#" style="font-size: 17px; font-weight: 700; text-decoration: none; background: #FFFFFF; color: #0B0B12; padding: 16px 24px">RSVP on CampusGroups</a><a href="Events.dc.html" style="font-size: 17px; font-weight: 700; text-decoration: none; border: 2px solid #FFFFFF; padding: 14px 22px">Event details</a></div>
+</sc-if>
+<sc-if value="{{ noUpcoming }}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #9EA6FF">Next event</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800">Our next event is coming together.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #D6D6E0">We announce dates on Instagram first. Every event is open to all Duke students.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#" style="font-size: 17px; font-weight: 700; text-decoration: none; background: #FFFFFF; color: #0B0B12; padding: 16px 24px">Follow us on Instagram</a><a href="Events.dc.html" style="font-size: 17px; font-weight: 700; text-decoration: none; border: 2px solid #FFFFFF; padding: 14px 22px">See past events</a></div>
+</sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 0">
+<p style="margin: 0 0 16px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #9EA6FF">Past events</p>
+<a href="Recap.dc.html" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-top: 1px solid #3A3A4A; text-decoration: none"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">Nov 16, 2026 · with Andrew Yaffe</span><span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em">How I Quit My Dream Job</span></a>
+<a href="Recap2.dc.html" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-top: 1px solid #3A3A4A; text-decoration: none"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">Nov 4, 2026 · with Jeffrey Bohrer</span><span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em">The Belief That You're Behind</span></a>
+<a href="Events.dc.html" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-top: 1px solid #3A3A4A; border-bottom: 1px solid #3A3A4A; text-decoration: none"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">Sept 28, 2026 · panel</span><span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em">Club Rejection and Other Options</span></a>
+</div>
+</div>
+</section>
+
+<section style="background: #2433FF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 40px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: clamp(36px, 5vw, 72px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 800; max-width: 1100px">“The perception of failure is always worse than the reality.”</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px">Andrew Yaffe, Nov 16, 2026</p>
+</div>
+</section>
+
+<footer style="background: #2433FF; border-top: 1px solid rgba(255,255,255,0.35)">
+<div style="max-width: 1360px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; font-size: 15px; line-height: 1.5">
+<p style="margin: 0; max-width: 640px">Fail @ Duke is a student-led initiative. It is not an official office of Duke University. If something heavier is going on, Duke's counseling services are there for you.</p>
+<div style="display: flex; gap: 24px; font-weight: 700"><a href="#" style="text-decoration: none">Instagram</a><a href="#" style="text-decoration: none">LinkedIn</a><a href="Share.dc.html" style="text-decoration: none">Share a resource</a><a href="Privacy.dc.html" style="text-decoration: none">Privacy</a></div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"upcomingScheduled":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":3920}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { qi: 0, n: 999, w: 999, sent: false }; this.hold = 0; }
+  who() { return "Fail @ Duke creates space for Duke students to talk honestly about setbacks, the ones we choose and the ones we don't, and to be more intentional about what we pursue next."; }
+  qs() {
+    return [
+      "Am I choosing this career for the work itself, or for the prestige?",
+      "What if being curious about everything makes it hard to commit to anything?",
+      "Am I pursuing this because it is expected of me, or because it reflects what I believe?",
+      "How do I get through a really hard year?",
+      "Who do I want to be, and can I be that person?",
+      "Am I living my life, or only observing it from the outside?"
+    ];
+  }
+  componentDidMount() {
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.onMq = () => { if (this.mq.matches) { this.stop(); if (this.wt) { clearInterval(this.wt); this.wt = null; } this.setState({ n: 999, w: 999 }); } else { this.start(); } };
+    this.mq.addEventListener('change', this.onMq);
+    if (!this.mq.matches) this.start();
+    const el = document.getElementById('who');
+    if (el && 'IntersectionObserver' in window && !this.mq.matches) {
+      this.setState({ w: 0 });
+      this.io = new IntersectionObserver((es) => { if (es.some(e => e.isIntersecting)) { this.io.disconnect(); this.typeWho(); } }, { threshold: 0.35 });
+      this.io.observe(el);
+    }
+  }
+  typeWho() {
+    if (this.mq && this.mq.matches) { this.setState({ w: 999 }); return; }
+    this.wt = setInterval(() => {
+      if (this.state.w < this.who().length) this.setState({ w: this.state.w + 1 });
+      else { clearInterval(this.wt); this.wt = null; }
+    }, 28);
+  }
+  componentWillUnmount() { this.stop(); if (this.wt) clearInterval(this.wt); if (this.io) this.io.disconnect(); if (this.mq) this.mq.removeEventListener('change', this.onMq); }
+  start() {
+    this.stop(); this.hold = 0; this.setState({ n: 0 });
+    this.t = setInterval(() => {
+      const q = this.qs()[this.state.qi];
+      if (this.state.n < q.length) { this.setState({ n: this.state.n + 1 }); }
+      else { this.hold += 1; if (this.hold > 70) { this.hold = 0; this.setState({ qi: (this.state.qi + 1) % this.qs().length, n: 0 }); } }
+    }, 42);
+  }
+  stop() { if (this.t) clearInterval(this.t); this.t = null; }
+  renderVals() {
+    const qs = this.qs();
+    const q = qs[this.state.qi];
+    return {
+      typed: q.slice(0, this.state.n),
+      fullQ: q,
+      whoLine: this.who(),
+      whoTyped: this.who().slice(0, this.state.w),
+      num: this.state.qi + 1,
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      send: () => this.setState({ sent: true }),
+      total: qs.length,
+      shuffle: () => { this.hold = 0; const reduce = this.mq && this.mq.matches; this.setState({ qi: (this.state.qi + 1) % qs.length, n: reduce ? 999 : 0 }); },
+      feelings: ["I feel like I'm falling behind", "I don't know what I want to do", "I'm struggling with rejection", "I'm afraid to change directions", "I'm constantly comparing myself", "I'm trying to figure out who I am", "I'm struggling with perfectionism", "I'm redefining what success means to me", "I feel overwhelmed by expectations", "I'm going through something hard"],
+      upcoming: this.props.upcomingScheduled ?? false,
+      noUpcoming: !(this.props.upcomingScheduled ?? false)
+    };
+  }
+}
+</script>
+</body>
+</html>

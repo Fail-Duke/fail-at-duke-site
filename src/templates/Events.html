@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A, Events</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#2433FF}
+a{color:inherit}a:hover{opacity:.8}
+a:focus-visible{outline:3px solid #2433FF;outline-offset:3px}
+.dark a:focus-visible{outline-color:#FFFFFF}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif; color: #0B0B12; background: #FFFFFF">
+
+<div class="dark" style="background: #2433FF; color: #FFFFFF">
+<header style="max-width: 1360px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<a href="Main.dc.html" style="font-weight: 900; font-size: 19px; letter-spacing: -0.02em; text-decoration: none">FAIL @ DUKE</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px; font-weight: 500">
+<a href="About.dc.html" style="text-decoration: none">About</a>
+<a href="Events.dc.html" aria-current="page" style="text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px">Events</a>
+<a href="Library.dc.html" style="text-decoration: none">The FAIL Library</a>
+<a href="Involved.dc.html" style="text-decoration: none">Get Involved</a>
+</nav>
+</header>
+<section style="max-width: 1360px; margin: 0 auto; padding: 64px 40px 80px; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase">Events</p>
+<h1 style="margin: 0; font-size: clamp(48px, 8vw, 120px); line-height: 0.96; letter-spacing: -0.035em; font-weight: 900; max-width: 1200px">No application. No second round.</h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.45; font-weight: 500; max-width: 680px">Small roundtables, conversations and panels with people a step or two ahead of you. Open to every Duke student. Just show up.</p>
+</section>
+</div>
+
+<section class="dark" style="background: #0B0B12; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 80px 40px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #9EA6FF">Coming up</p>
+<sc-if value="{{ upcoming }}" hint-placeholder-val="{{ false }}">
+<h2 style="margin: 0; font-size: 56px; line-height: 1; letter-spacing: -0.03em; font-weight: 800">[EVENT TITLE]</h2>
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 16px; line-height: 1.7; color: #D6D6E0">[FORMAT] · [DATE] · [TIME] · [LOCATION]</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #D6D6E0; max-width: 680px">[ONE OR TWO SENTENCES ON THE QUESTION THIS EVENT IS ABOUT]</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#" style="font-size: 17px; font-weight: 700; text-decoration: none; background: #FFFFFF; color: #0B0B12; padding: 16px 24px">RSVP on CampusGroups</a>
+<a href="#" style="font-size: 17px; font-weight: 700; text-decoration: none; border: 2px solid #FFFFFF; padding: 14px 22px">Add to calendar</a>
+</div>
+</sc-if>
+<sc-if value="{{ noUpcoming }}" hint-placeholder-val="{{ true }}">
+<h2 style="margin: 0; font-size: 56px; line-height: 1; letter-spacing: -0.03em; font-weight: 800">Our next event is coming together.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #D6D6E0; max-width: 680px">We announce dates on Instagram first. Follow along and you'll hear as soon as it's set.</p>
+<a href="#" style="align-self: flex-start; font-size: 17px; font-weight: 700; text-decoration: none; background: #FFFFFF; color: #0B0B12; padding: 16px 24px">Follow us on Instagram</a>
+</sc-if>
+</div>
+</section>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 88px 40px 96px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: baseline">
+<h2 style="margin: 0; font-size: 56px; line-height: 1; letter-spacing: -0.03em; font-weight: 800">What we've done</h2>
+<p style="margin: 0; font-size: 17px; color: #4A4A57">Recaps appear here as we write them up.</p>
+</div>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{ past }}" as="e" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px 40px; padding: 32px 0; border-top: 2px solid #0B0B12; align-items: baseline">
+<span style="display: flex; flex-direction: column; gap: 6px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; line-height: 1.6; color: #4A4A57"><span style="color: #0B0B12; font-weight: 500">{{ e.date }}</span><span>{{ e.format }}</span></span>
+<span style="grid-column: span 2; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 36px; line-height: 1.05; font-weight: 800; letter-spacing: -0.025em">{{ e.title }}</span><span style="font-size: 18px; color: #4A4A57">{{ e.who }}</span></span>
+<span><sc-if value="{{ e.hasRecap }}" hint-placeholder-val="{{ true }}"><a href="{{ e.href }}" style="font-size: 16px; font-weight: 700; color: #2433FF; text-decoration: none">Read the recap →</a></sc-if></span>
+</div>
+</sc-for>
+<div style="border-top: 2px solid #0B0B12"></div>
+</div>
+</section>
+
+<section style="background: #2433FF; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 80px 40px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<h2 style="margin: 0; font-size: 44px; line-height: 1.04; letter-spacing: -0.03em; font-weight: 800">Want to co-host one?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5">We've partnered with student groups and Duke offices. If you have a question your members keep asking, write to us.</p>
+</div>
+<a href="mailto:failatduke@gmail.com" style="font-size: 17px; font-weight: 700; text-decoration: none; background: #FFFFFF; color: #2433FF; padding: 16px 24px">failatduke@gmail.com</a>
+</div>
+</section>
+
+<footer style="background: #2433FF; color: #FFFFFF; border-top: 1px solid rgba(255,255,255,0.35)">
+<div style="max-width: 1360px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; font-size: 15px; line-height: 1.5">
+<p style="margin: 0; max-width: 640px">Fail @ Duke is a student-led initiative. It is not an official office of Duke University. If something heavier is going on, Duke's counseling services are there for you.</p>
+<div style="display: flex; gap: 24px; font-weight: 700"><a href="#" style="text-decoration: none">Instagram</a><a href="#" style="text-decoration: none">LinkedIn</a><a href="Share.dc.html" style="text-decoration: none">Share a resource</a><a href="Privacy.dc.html" style="text-decoration: none">Privacy</a></div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"upcomingScheduled":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":2250}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      upcoming: this.props.upcomingScheduled ?? false,
+      noUpcoming: !(this.props.upcomingScheduled ?? false),
+      past: [
+        { date: "Nov 16, 2026", format: "Conversation · Crown Commons", title: "How I Quit My Dream Job", who: "With Andrew Yaffe, former NBA executive and former CEO of Dude Perfect. Co-hosted with Duke Senior Class Council and the Duke Career Center.", hasRecap: true, href: "Recap.dc.html" },
+        { date: "Nov 4, 2026", format: "Roundtable · Upstairs Wu 241", title: "The Belief That You're Behind", who: "With Jeffrey Bohrer, a Duke senior studying statistics, with minors in chemistry and literature.", hasRecap: true, href: "Recap2.dc.html" },
+        { date: "Sept 28, 2026", format: "Panel · 6:00 to 7:30 PM", title: "Club Rejection and Other Options", who: "Our first event of the 2026 to 2027 year. Seniors Anna Ochs, Pallavi Bhargava and Jaden Small on what failure looked like for them at Duke.", hasRecap: false, href: "#" },
+        { date: "Mar 18, 2026", format: "Talks and table conversations · Penn Pavilion", title: "Fail @ Duke: our first evening", who: "Senior speakers on a time they failed at Duke, followed by conversation at every table. Supported by Duke Student Affairs and the Duke Creator Lab.", hasRecap: false, href: "#" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

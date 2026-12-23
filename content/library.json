@@ -1,0 +1,241 @@
+{
+  "feelings": [
+    {
+      "key": "behind",
+      "label": "I feel like I'm falling behind"
+    },
+    {
+      "key": "dontknow",
+      "label": "I don't know what I want to do"
+    },
+    {
+      "key": "rejection",
+      "label": "I'm struggling with rejection"
+    },
+    {
+      "key": "change",
+      "label": "I'm afraid to change directions"
+    },
+    {
+      "key": "comparing",
+      "label": "I'm constantly comparing myself"
+    },
+    {
+      "key": "who",
+      "label": "I'm trying to figure out who I am"
+    },
+    {
+      "key": "perfection",
+      "label": "I'm struggling with perfectionism"
+    },
+    {
+      "key": "success",
+      "label": "I'm redefining what success means to me"
+    },
+    {
+      "key": "expect",
+      "label": "I feel overwhelmed by expectations"
+    },
+    {
+      "key": "hard",
+      "label": "I'm going through something hard"
+    }
+  ],
+  "entries": [
+    {
+      "slug": "the-monkey-the-student-joan-didion",
+      "q": "Am I living my life, or only observing it from the outside?",
+      "title": "The Monkey & the Student: Joan Didion in an Era of Surveillance",
+      "resource": "The Monkey & the Student: Joan Didion in an Era of Surveillance",
+      "creator": "",
+      "type": "Article",
+      "credit": "Kate Foster, Class of 2029",
+      "meta": "Article · Kate Foster, Class of 2029",
+      "feelings": [
+        "who"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "sam-altman-on-nearly-taking-an",
+      "q": "Am I choosing this career for the work itself, or for the prestige?",
+      "title": "Sam Altman on Nearly Taking an Investment Banking Offer",
+      "resource": "Sam Altman on Nearly Taking an Investment Banking Offer",
+      "creator": "",
+      "type": "Video",
+      "credit": "Kate Foster, Class of 2029",
+      "meta": "Video · Kate Foster, Class of 2029",
+      "feelings": [
+        "success",
+        "expect"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "david-senra-ben-wilson-on-lessons",
+      "q": "How would I spend my time if I took my own finitude seriously?",
+      "title": "David Senra: Ben Wilson on Lessons from History's Greatest Leaders",
+      "resource": "David Senra: Ben Wilson on Lessons from History's Greatest Leaders",
+      "creator": "",
+      "type": "Video",
+      "credit": "Avery Armstrong, Class of 2027",
+      "meta": "Video · Avery Armstrong, Class of 2027",
+      "feelings": [
+        "success"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "the-curse-of-optionality-tim-ferriss",
+      "q": "What if being curious about everything makes it hard to commit to anything?",
+      "title": "The Curse of Optionality: Tim Ferriss on Experiments, Risk, and Freedom",
+      "resource": "The Curse of Optionality: Tim Ferriss on Experiments, Risk, and Freedom",
+      "creator": "",
+      "type": "Video",
+      "credit": "Ella Etchandy, Class of 2027",
+      "meta": "Video · Ella Etchandy, Class of 2027",
+      "feelings": [
+        "dontknow",
+        "change"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "the-god-of-small-things",
+      "q": "Can a story about a small corner of the world say something as large as one that spans continents and generations?",
+      "title": "The God of Small Things, Arundhati Roy",
+      "resource": "The God of Small Things",
+      "creator": "Arundhati Roy",
+      "type": "Book",
+      "credit": "Georgia Lazarus, Class of 2027",
+      "meta": "Book · Georgia Lazarus, Class of 2027",
+      "feelings": [],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "the-subtle-art-of-not-giving",
+      "q": "How do I get through a really hard year?",
+      "title": "The Subtle Art of Not Giving a F*ck, Mark Manson",
+      "resource": "The Subtle Art of Not Giving a F*ck",
+      "creator": "Mark Manson",
+      "type": "Book",
+      "credit": "Chap Burnette, Class of 2028",
+      "meta": "Book · Chap Burnette, Class of 2028",
+      "feelings": [
+        "hard"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "dissect-frank-oceans-ivy",
+      "q": "How can I let go of anger and hurt and still remember the good in a painful experience?",
+      "title": "Dissect: Frank Ocean's “Ivy”",
+      "resource": "Dissect: Frank Ocean’s “Ivy”",
+      "creator": "",
+      "type": "Podcast",
+      "credit": "Class of 2027",
+      "meta": "Podcast · Class of 2027",
+      "feelings": [
+        "hard"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "we-never-change",
+      "q": "Who do I want to be, and can I be that person?",
+      "title": "“We Never Change,” Coldplay",
+      "resource": "“We Never Change”",
+      "creator": "Coldplay",
+      "type": "Song",
+      "credit": "Class of 2027",
+      "meta": "Song · Class of 2027",
+      "feelings": [
+        "who"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "walkable-city",
+      "q": "Why am I happier in some cities than in others?",
+      "title": "Walkable City, Jeff Speck",
+      "resource": "Walkable City",
+      "creator": "Jeff Speck",
+      "type": "Book",
+      "credit": "Class of 2029",
+      "meta": "Book · Class of 2029",
+      "feelings": [],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "when-breath-becomes-air",
+      "q": "What is the point of life, and why am I doing everything I'm doing?",
+      "title": "When Breath Becomes Air, Paul Kalanithi",
+      "resource": "When Breath Becomes Air",
+      "creator": "Paul Kalanithi",
+      "type": "Book",
+      "credit": "Class of 2029",
+      "meta": "Book · Class of 2029",
+      "feelings": [
+        "dontknow",
+        "success"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "when-breath-becomes-air-2",
+      "q": "What truly matters in life?",
+      "title": "When Breath Becomes Air, Paul Kalanithi",
+      "resource": "When Breath Becomes Air",
+      "creator": "Paul Kalanithi",
+      "type": "Book",
+      "credit": "Faith You, Class of 2029",
+      "meta": "Book · Faith You, Class of 2029",
+      "feelings": [
+        "success"
+      ],
+      "meaning": "Success in its many forms is desirable, but at the end of the day, being with the people who love and support you matters most.",
+      "link": ""
+    },
+    {
+      "slug": "what-should-we-do-with-our",
+      "q": "Am I pursuing this because it is expected of me, or because it reflects what I believe and value?",
+      "title": "What Should We Do With Our Brain?, Catherine Malabou",
+      "resource": "What Should We Do With Our Brain?",
+      "creator": "Catherine Malabou",
+      "type": "Book",
+      "credit": "Class of 2027",
+      "meta": "Book · Class of 2027",
+      "feelings": [
+        "expect",
+        "success"
+      ],
+      "meaning": "",
+      "link": ""
+    },
+    {
+      "slug": "tell-me-you-agree-with-me",
+      "q": "Should I ever agree with an idea completely?",
+      "title": "Tell Me You Agree With Me — in Part, Carlos Lozada",
+      "resource": "Tell Me You Agree With Me — in Part",
+      "creator": "Carlos Lozada",
+      "type": "Article",
+      "credit": "Charlie November, Class of 2027",
+      "meta": "Article · Charlie November, Class of 2027",
+      "feelings": [
+        "who"
+      ],
+      "meaning": "",
+      "link": ""
+    }
+  ]
+}

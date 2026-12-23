@@ -1,0 +1,11 @@
+html{-webkit-text-size-adjust:100%}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:#0B0B12;padding:12px 16px;font:700 16px 'Inter Tight',Arial,sans-serif}
+.skip:focus{left:8px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #FFB800;outline-offset:2px}
+.preview-bar{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;align-items:center;background:#0B0B12;color:#fff;font:500 14px/1.4 'Inter Tight',Arial,sans-serif;padding:10px 16px;text-align:center}
+.preview-bar a{color:#fff;font-weight:700}
+@media (max-width:640px){
+  section[aria-label="Fail @ Duke"]{min-height:auto!important;padding-top:24px!important}
+  header{padding:20px 20px!important}
+  header nav{gap:12px 20px!important}
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A, The Library</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#2433FF}
+a{color:inherit}a:hover{opacity:.8}
+button:focus-visible,a:focus-visible{outline:3px solid #2433FF;outline-offset:3px}
+.blue a:focus-visible,.blue button:focus-visible{outline-color:#FFFFFF}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif; color: #0B0B12; background: #FFFFFF">
+
+<div class="blue" style="background: #2433FF; color: #FFFFFF">
+<header style="max-width: 1360px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<a href="Main.dc.html" style="font-weight: 900; font-size: 19px; letter-spacing: -0.02em; text-decoration: none">FAIL @ DUKE</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px; font-weight: 500">
+<a href="About.dc.html" style="text-decoration: none">About</a>
+<a href="Events.dc.html" style="text-decoration: none">Events</a>
+<a href="Library.dc.html" aria-current="page" style="text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px">The FAIL Library</a>
+<a href="Involved.dc.html" style="text-decoration: none">Get Involved</a>
+</nav>
+</header>
+<section style="max-width: 1360px; margin: 0 auto; padding: 64px 40px 80px; display: flex; flex-direction: column; gap: 32px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase">The FAIL Library · {{total}} entries</p>
+<h1 style="margin: 0; font-size: clamp(48px, 8vw, 120px); line-height: 0.96; letter-spacing: -0.035em; font-weight: 900">What helped, when it didn't go to plan.</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.35); padding-top: 28px">
+<p style="margin: 0; font-size: 21px; line-height: 1.45; font-weight: 500; max-width: 640px">Books, podcasts, articles and songs shared by Duke students. Each one is filed under the question its student was asking when they found it.</p>
+<a href="Share.dc.html" style="font-size: 17px; font-weight: 700; text-decoration: none; background: #FFFFFF; color: #2433FF; padding: 16px 24px; min-height: 24px">Share a resource</a>
+</div>
+</section>
+</div>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 64px 40px 96px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">What are you navigating?</h2>
+<div role="group" aria-label="Filter by what you're navigating" style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ chips }}" as="c" hint-placeholder-count="11">
+<button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="font: inherit; font-size: 16px; font-weight: 700; min-height: 44px; padding: 10px 16px; cursor: pointer; border: 2px solid #0B0B12; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }} <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 400; font-size: 14px">{{ c.n }}</span></button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 0 0 14px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #4A4A57">
+<span style="flex: 2 1 560px">The question</span><span style="flex: 1 1 300px">What helped · who shared it</span>
+</div>
+<sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display: flex; flex-direction: column; gap: 16px; padding: 40px 0; border-top: 2px solid #0B0B12">
+<p style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em">Nothing here yet.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #2E2E3A; max-width: 720px">No one has shared a resource for this one so far. If something helped you through it, you could be the first, and the entries under “Everything” may still speak to where you are.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="Share.dc.html" style="font-size: 17px; font-weight: 700; text-decoration: none; background: #2433FF; color: #FFFFFF; padding: 16px 24px">Share a resource</a><button onClick="{{ showAll }}" style="font: inherit; font-size: 17px; font-weight: 700; color: #0B0B12; background: #FFFFFF; border: 2px solid #0B0B12; padding: 14px 22px; min-height: 52px; cursor: pointer">Show everything</button></div>
+</div>
+</sc-if>
+<sc-for list="{{ shown }}" as="e" hint-placeholder-count="13">
+<a href="{{ e.href }}" style="display: flex; flex-wrap: wrap; gap: 12px 40px; padding: 28px 0; border-top: 2px solid #0B0B12; text-decoration: none; color: #0B0B12">
+<span style="flex: 2 1 560px; min-width: 0; font-size: 30px; line-height: 1.12; font-weight: 700; letter-spacing: -0.02em">{{ e.q }}</span>
+<span style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 17px; line-height: 1.4">
+<span style="font-weight: 700">{{ e.title }}</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; color: #4A4A57">{{ e.meta }}</span>
+</span>
+</a>
+</sc-for>
+<div style="border-top: 2px solid #0B0B12"></div>
+</div>
+</section>
+
+<section style="background: #0B0B12; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 80px 40px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800">Something got you through it?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #D6D6E0">Tell us the question you were asking and what helped. Your name is optional, and we read every entry before it goes up.</p>
+</div>
+<a href="Share.dc.html" style="font-size: 17px; font-weight: 700; text-decoration: none; background: #FFFFFF; color: #0B0B12; padding: 16px 24px">Share a resource</a>
+</div>
+</section>
+
+<footer style="background: #2433FF; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; font-size: 15px; line-height: 1.5">
+<p style="margin: 0; max-width: 640px">Fail @ Duke is a student-led initiative. It is not an official office of Duke University. If something heavier is going on, Duke's counseling services are there for you.</p>
+<div style="display: flex; gap: 24px; font-weight: 700"><a href="#" style="text-decoration: none">Instagram</a><a href="#" style="text-decoration: none">LinkedIn</a><a href="Share.dc.html" style="text-decoration: none">Share a resource</a><a href="Privacy.dc.html" style="text-decoration: none">Privacy</a></div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3070}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sel: 'all' }; }
+  feelings() {
+    return [
+      ['behind', "I feel like I'm falling behind"],
+      ['dontknow', "I don't know what I want to do"],
+      ['rejection', "I'm struggling with rejection"],
+      ['change', "I'm afraid to change directions"],
+      ['comparing', "I'm constantly comparing myself"],
+      ['who', "I'm trying to figure out who I am"],
+      ['perfection', "I'm struggling with perfectionism"],
+      ['success', "I'm redefining what success means to me"],
+      ['expect', "I feel overwhelmed by expectations"],
+      ['hard', "I'm going through something hard"]
+    ];
+  }
+  entries() {
+    return [
+      { q: "Am I living my life, or only observing it from the outside?", title: "The Monkey & the Student: Joan Didion in an Era of Surveillance", meta: "Article · Kate Foster, Class of 2029", f: ['who'] },
+      { q: "Am I choosing this career for the work itself, or for the prestige?", title: "Sam Altman on Nearly Taking an Investment Banking Offer", meta: "Video · Kate Foster, Class of 2029", f: ['success', 'expect'] },
+      { q: "How would I spend my time if I took my own finitude seriously?", title: "David Senra: Ben Wilson on Lessons from History's Greatest Leaders", meta: "Video · Avery Armstrong, Class of 2027", f: ['success'] },
+      { q: "What if being curious about everything makes it hard to commit to anything?", title: "The Curse of Optionality: Tim Ferriss on Experiments, Risk, and Freedom", meta: "Video · Ella Etchandy, Class of 2027", f: ['dontknow', 'change'] },
+      { q: "Can a story about a small corner of the world say something as large as one that spans continents and generations?", title: "The God of Small Things, Arundhati Roy", meta: "Book · Georgia Lazarus, Class of 2027", f: [] },
+      { q: "How do I get through a really hard year?", title: "The Subtle Art of Not Giving a F*ck, Mark Manson", meta: "Book · Chap Burnette, Class of 2028", f: ['hard'] },
+      { q: "How can I let go of anger and hurt and still remember the good in a painful experience?", title: "Dissect: Frank Ocean's \u201cIvy\u201d", meta: "Podcast · Class of 2027", f: ['hard'] },
+      { q: "Who do I want to be, and can I be that person?", title: "\u201cWe Never Change,\u201d Coldplay", meta: "Song · Class of 2027", f: ['who'] },
+      { q: "Why am I happier in some cities than in others?", title: "Walkable City, Jeff Speck", meta: "Book · Class of 2029", f: [] },
+      { q: "What is the point of life, and why am I doing everything I'm doing?", title: "When Breath Becomes Air, Paul Kalanithi", meta: "Book · Class of 2029", f: ['dontknow', 'success'] },
+      { q: "What truly matters in life?", title: "When Breath Becomes Air, Paul Kalanithi", meta: "Book · Faith You, Class of 2029", f: ['success'] },
+      { q: "Am I pursuing this because it is expected of me, or because it reflects what I believe and value?", title: "What Should We Do With Our Brain?, Catherine Malabou", meta: "Book · Class of 2027", f: ['expect', 'success'] },
+      { q: "Should I ever agree with an idea completely?", title: "Tell Me You Agree With Me \u2014 in Part, Carlos Lozada", meta: "Article · Charlie November, Class of 2027", f: ['who'] }
+    ];
+  }
+  renderVals() {
+    const all = this.entries();
+    const sel = this.state.sel;
+    const chip = (key, label, n) => {
+      const on = sel === key;
+      return { label, n, on: on ? 'true' : 'false', bg: on ? '#0B0B12' : '#FFFFFF', fg: on ? '#FFFFFF' : '#0B0B12', pick: () => this.setState({ sel: key }) };
+    };
+    const chips = [chip('all', 'Everything', all.length)].concat(this.feelings().map(([k, l]) => chip(k, l, all.filter(e => e.f.includes(k)).length)));
+    return {
+      total: all.length,
+      chips,
+      shown: sel === 'all' ? all : all.filter(e => e.f.includes(sel)),
+      empty: sel !== 'all' && all.filter(e => e.f.includes(sel)).length === 0,
+      showAll: () => this.setState({ sel: 'all' })
+    };
+  }
+}
+</script>
+</body>
+</html>

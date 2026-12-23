@@ -4,12 +4,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
+    "build": "node build.mjs",
+    "dev": "node build.mjs && npx --yes serve dist"
   },
   "dependencies": {
-    "@notionhq/client": "^5.35.2",
-    "astro": "^7.5.3"
+    "@notionhq/client": "^5.35.2"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.15"
   }
 }

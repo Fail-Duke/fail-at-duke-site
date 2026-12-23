@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A, About</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#2433FF}
+a{color:inherit}a:hover{opacity:.8}
+a:focus-visible{outline:3px solid #2433FF;outline-offset:3px}
+.blue a:focus-visible,.dark a:focus-visible{outline-color:#FFFFFF}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.caret{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif; color: #0B0B12; background: #FFFFFF">
+
+<div class="blue" style="background: #2433FF; color: #FFFFFF">
+<header style="max-width: 1360px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<a href="Main.dc.html" style="font-weight: 900; font-size: 19px; letter-spacing: -0.02em; text-decoration: none">FAIL @ DUKE</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px; font-weight: 500">
+<a href="About.dc.html" aria-current="page" style="text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px">About</a>
+<a href="Events.dc.html" style="text-decoration: none">Events</a>
+<a href="Library.dc.html" style="text-decoration: none">The FAIL Library</a>
+<a href="Involved.dc.html" style="text-decoration: none">Get Involved</a>
+</nav>
+</header>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 72px 40px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase">Why we started</p>
+<h1 aria-label="You got into Duke. Why does it feel like you have to get in all over again?" style="margin: 0; font-size: clamp(40px, 6.4vw, 96px); line-height: 0.98; letter-spacing: -0.03em; font-weight: 900; max-width: 1240px; min-height: 2.9em; text-wrap: balance"><span aria-hidden="true">{{typed}}</span><span class="caret" style="display: inline-block; width: 0.08em; height: 0.82em; background: #FFFFFF; margin-left: 0.06em; vertical-align: -0.06em; animation: blink 1s steps(1) infinite" aria-hidden="true"></span></h1>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 24px 64px; border-top: 1px solid rgba(255,255,255,0.35); padding-top: 32px">
+<p style="margin: 0; font-size: 20px; line-height: 1.5; font-weight: 500">Most of us arrived at Duke without knowing how competitive campus life would be. Within weeks, new students face applications, coffee chats, interviews, auditions and round after round of recruitment, for business and consulting groups and also for dance, a cappella, service, research and cultural organizations.</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5; font-weight: 500">Many students leave those first weeks disappointed, shut out or convinced they are already behind, before they have found their footing. The four of us who founded Fail @ Duke had each seen this happen. We had also seen the quieter version of it, which is getting into something and realizing it was never what we wanted.</p>
+</div>
+</section>
+</div>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 96px 40px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 20px; max-width: 900px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #2433FF">A conversation already happening</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800">Students were already talking about this.</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.55">Sometimes anonymously online, sometimes with close friends, and sometimes years after the experience itself. We wanted to create more opportunities for those conversations to happen openly, across class years, and while students were still navigating them.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 32px">
+<sc-if value="{{ showReddit }}" hint-placeholder-val="{{ true }}">
+<figure style="margin: 0; border: 2px solid #0B0B12; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: #4A4A57">On r/duke, anonymously</p>
+<p style="margin: 0; font-size: 28px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em">Club rejection, and what comes next</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">A first-year wrote about rushing two business fraternities, not making it past the first round of either, and finding that every other club's deadline had already passed. What worried them most was the feeling of already being behind.</p>
+<p style="margin: auto 0 0; font-size: 15px; color: #4A4A57">Paraphrased to protect the author's anonymity.</p>
+</figure>
+</sc-if>
+<sc-if value="{{ showChronicle }}" hint-placeholder-val="{{ true }}">
+<figure style="margin: 0; border: 2px solid #0B0B12; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: #4A4A57">The Chronicle · September 2025</p>
+<p style="margin: 0; font-size: 28px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em">You got rejected from ‘every’ club. Now what?</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Katelyn Cai, one of our four founders, wrote about leaving a selective business fraternity as a first-year. She described a club culture that sells selectivity as a prize, and argued that students are more than what they get into.</p>
+<a href="https://dukechronicle.com/article/092425-cai-20250925" style="margin-top: auto; align-self: flex-start; font-size: 17px; font-weight: 700; text-decoration: none; border: 2px solid #0B0B12; padding: 14px 22px">Read the column in The Chronicle</a>
+</figure>
+</sc-if>
+</div>
+</section>
+
+<section style="border-top: 1px solid #DADAE3">
+<div style="max-width: 1360px; margin: 0 auto; padding: 96px 40px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 20px; max-width: 900px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #2433FF">How we started</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800">Four students, two seniors and two first-years.</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.55">In spring 2026, the four of us kept noticing the same thing. Admissions were getting more competitive, the internship search was getting harder, and Duke was becoming more stressful. It didn't have to be this way. On March 18, 2026, we hosted our first event in Penn Pavilion, part TEDx talk and part casual dinner party. Seniors gave short talks about a time they failed or went through a major change at Duke, socially, professionally or academically. After each one, first-years and upperclassmen talked it through at their tables. The question running through the night is one we still ask: who are you after you fail?</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 24px">
+<sc-for list="{{ founders }}" as="f" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 8px; border-top: 2px solid #0B0B12; padding-top: 20px">
+<p style="margin: 0; font-size: 26px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em">{{ f.name }}</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #4A4A57">Co-founder · {{ f.year }}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="dark" style="background: #0B0B12; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 96px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 20px; max-width: 900px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #9EA6FF">Where we are today</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800">We started with club rejection. We kept going.</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #D6D6E0">The same feelings showed up everywhere else. A major that stopped feeling right, an internship that fell through, a path chosen for how it looks rather than what it holds, a hard year nobody would have chosen. Today we bring students together to talk about academic, professional, social and personal uncertainty, and we keep a library of what helped them through it.</p>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #3A3A4A; padding-top: 20px"><dt style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">Founded</dt><dd style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em">Spring 2026</dd></div>
+<div style="display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #3A3A4A; padding-top: 20px"><dt style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">Events held</dt><dd style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em">4, since spring 2026</dd></div>
+<div style="display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #3A3A4A; padding-top: 20px"><dt style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">Partners and supporters</dt><dd style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Duke Student Affairs, the Duke Creator Lab, Duke Senior Class Council, the Duke Career Center and the Provost's Initiative on Pluralism, Free Inquiry and Belonging</dd></div>
+<div style="display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #3A3A4A; padding-top: 20px"><dt style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">The FAIL Library</dt><dd style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em">14 recommendations</dd></div>
+</dl>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #B8B8C8">This year's team</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.6">Gia Jimenez ('29), Faith You ('29), Charlie November ('27), Naomi Scott ('27) and Joe Asamoah-Boadu ('26)</p>
+</div>
+</div>
+</section>
+
+<section>
+<div style="max-width: 1360px; margin: 0 auto; padding: 96px 40px; display: flex; flex-direction: column; gap: 40px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #2433FF">What we do</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px">
+<a href="Events.dc.html" style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid #0B0B12; padding-top: 22px; text-decoration: none"><span style="font-size: 28px; font-weight: 800; letter-spacing: -0.02em">Roundtables →</span><span style="font-size: 18px; line-height: 1.5; color: #4A4A57">Small, open conversations among students about one shared question.</span></a>
+<a href="Events.dc.html" style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid #0B0B12; padding-top: 22px; text-decoration: none"><span style="font-size: 28px; font-weight: 800; letter-spacing: -0.02em">Speaker conversations →</span><span style="font-size: 18px; line-height: 1.5; color: #4A4A57">Seniors, alumni and guests on what didn't go to plan, and what they learned from it.</span></a>
+<a href="Library.dc.html" style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid #0B0B12; padding-top: 22px; text-decoration: none"><span style="font-size: 28px; font-weight: 800; letter-spacing: -0.02em">The FAIL Library →</span><span style="font-size: 18px; line-height: 1.5; color: #4A4A57">Books, podcasts, articles and songs shared by Duke students, each filed under the question they were asking.</span></a>
+</div>
+</div>
+</section>
+
+<footer style="background: #2433FF; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; font-size: 15px; line-height: 1.5">
+<p style="margin: 0; max-width: 640px">Fail @ Duke is a student-led initiative. It is not an official office of Duke University. If something heavier is going on, Duke's counseling services are there for you.</p>
+<div style="display: flex; gap: 24px; font-weight: 700"><a href="#" style="text-decoration: none">Instagram</a><a href="#" style="text-decoration: none">LinkedIn</a><a href="Share.dc.html" style="text-decoration: none">Share a resource</a><a href="Privacy.dc.html" style="text-decoration: none">Privacy</a></div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showReddit":{"editor":"boolean","default":true},"showChronicle":{"editor":"boolean","default":true},"$preview":{"width":1440,"height":3600}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { n: 999 }; }
+  line() { return "You got into Duke. Why does it feel like you have to get in all over again?"; }
+  componentDidMount() {
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.onMq = () => { if (this.mq.matches) { this.stop(); this.setState({ n: 999 }); } else { this.start(); } };
+    this.mq.addEventListener('change', this.onMq);
+    if (!this.mq.matches) this.start();
+  }
+  componentWillUnmount() { this.stop(); if (this.mq) this.mq.removeEventListener('change', this.onMq); }
+  start() {
+    this.stop(); this.setState({ n: 0 });
+    this.t = setInterval(() => {
+      if (this.state.n < this.line().length) this.setState({ n: this.state.n + 1 });
+      else this.stop();
+    }, 40);
+  }
+  stop() { if (this.t) clearInterval(this.t); this.t = null; }
+  renderVals() {
+    return {
+      typed: this.line().slice(0, this.state.n),
+      showReddit: this.props.showReddit ?? true,
+      showChronicle: this.props.showChronicle ?? true,
+      founders: [
+        { name: "Adom Appiah", year: "Class of 2026" },
+        { name: "Katelyn Cai", year: "Class of 2026" },
+        { name: "Gia Jimenez", year: "Class of 2029" },
+        { name: "Faith You", year: "Class of 2029" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
